@@ -4,7 +4,6 @@ Desarrollador • Machine Learning • Data Analysis
 
 📍 Bogotá, Colombia  
 📧 camian06@hotmail.com  
-📱 314 354 9289  
 🔗 GitHub: https://github.com/KmiloAC
 
 ---
